@@ -1,0 +1,23 @@
+services:
+  media:
+    build: app
+    container_name: media
+    hostname: media
+    restart: unless-stopped
+    # volumes:
+    #   - type: bind
+    #     source: /path/to/db
+    #     target: /db
+  
+  static:
+    build: static
+    container_name: media-static
+    hostname: static
+    restart: unless-stopped
+
+  nginx:
+    build: nginx
+    container_name: media-nginx
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8000:80"

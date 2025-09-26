@@ -1,0 +1,12 @@
+[plex]
+host = "https://plex.example.ca"
+token = "my-secret-token-🤫"
+myuserid = "1234567890" # probably just 1 if you're the only user of your server.
+timezone = "Europe/Berlin"
+
+[site]
+title = "My Awesome Dashboard Site"
+hostname = "my-very-short-host-name.easy-to-type.example.com"
+
+[tmdb]
+token = "1234"
